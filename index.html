@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Biodata Muhammad Abdul Wahhab</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: white;
+
+    background:
+        radial-gradient(circle at top, #9b5cff 0%, #4c1685 35%, #160021 100%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Kartu utama */
+.container {
+    width: 100%;
+    max-width: 750px;
+
+    padding: 30px;
+
+    background: rgba(20, 5, 35, 0.78);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 28px;
+
+    box-shadow: 0 20px 70px rgba(0,0,0,0.5);
+
+    text-align: center;
+
+    backdrop-filter: blur(15px);
+}
+
+/* Judul */
+.badge {
+    display: inline-block;
+
+    padding: 7px 15px;
+
+    background: #8b5cf6;
+    border-radius: 50px;
+
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+h1 {
+    margin-top: 15px;
+
+    font-size: clamp(28px, 7vw, 48px);
+}
+
+.deskripsi {
+    margin-top: 8px;
+    margin-bottom: 30px;
+
+    color: #ddd6fe;
+}
+
+/* Tombol biodata */
+.biodata {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 15px;
+}
+
+.box {
+    padding: 20px;
+
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 18px;
+
+    background: rgba(255,255,255,0.06);
+
+    color: white;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+
+    background: rgba(139,92,246,0.25);
+
+    border-color: #a855f7;
+
+    box-shadow: 0 10px 30px rgba(139,92,246,0.25);
+}
+
+.judul-box {
+    font-size: 12px;
+
+    color: #c4b5fd;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+}
+
+.teks-box {
+    margin-top: 8px;
+
+    font-weight: bold;
+}
+
+/* Tempat hasil */
+.hasil {
+    min-height: 75px;
+
+    margin-top: 20px;
+
+    padding: 20px;
+
+    border-radius: 18px;
+
+    background: rgba(0,0,0,0.25);
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 17px;
+}
+
+/* Coming soon */
+.coming {
+    margin-top: 18px;
+
+    padding: 22px;
+
+    border-radius: 18px;
+
+    border: 1px dashed #a78bfa;
+
+    background: rgba(124,58,237,0.12);
+}
+
+.coming-title {
+    color: #c4b5fd;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 8px;
+}
+
+.cursor {
+    display: inline-block;
+
+    width: 2px;
+
+    height: 18px;
+
+    background: #c084fc;
+
+    margin-left: 3px;
+
+    animation: kedip 0.7s infinite;
+}
+
+@keyframes kedip {
+    50% {
+        opacity: 0;
+    }
+}
+
+footer {
+    margin-top: 25px;
+
+    font-size: 12px;
+
+    color: #a78bfa;
+}
+
+/* Tampilan HP */
+@media (max-width: 550px) {
+
+    .container {
+        padding: 22px;
+    }
+
+    .biodata {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+
+<body>
+
+<div class="container">
+
+    <span class="badge">BIODATA SAYA</span>
+
+    <h1>Muhammad Abdul Wahhab</h1>
+
+    <p class="deskripsi">
+        Selamat datang di website biodata saya ✨
+    </p>
+
+
+    <!-- MENU BIODATA -->
+
+    <div class="biodata">
+
+        <div class="box"
+             onclick="tampilkan('Nama Lengkap', 'Muhammad Abdul Wahhab')">
+
+            <div class="judul-box">
+                Nama Lengkap
+            </div>
+
+            <div class="teks-box">
+                Klik untuk melihat
+            </div>
+
+        </div>
+
+
+        <div class="box"
+             onclick="tampilkan('Tempat', 'Tulakan, Donorojo, Jepara')">
+
+            <div class="judul-box">
+                Tempat
+            </div>
+
+            <div class="teks-box">
+                Klik untuk melihat
+            </div>
+
+        </div>
+
+
+        <div class="box"
+             onclick="tampilkan('Sekolah', 'MTs Nurul Burhan Blingoh')">
+
+            <div class="judul-box">
+                Sekolah
+            </div>
+
+            <div class="teks-box">
+                Klik untuk melihat
+            </div>
+
+        </div>
+
+
+        <div class="box"
+             onclick="tampilkan(
+             'Hobi',
+             'Main bola, olahraga lari, dan olahraga lainnya'
+             )">
+
+            <div class="judul-box">
+                Hobi
+            </div>
+
+            <div class="teks-box">
+                Klik untuk melihat
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- HASIL -->
+
+    <div class="hasil" id="hasil">
+
+        Klik salah satu biodata di atas...
+
+    </div>
+
+
+    <!-- COMING SOON -->
+
+    <div class="coming">
+
+        <div class="coming-title">
+            FITUR LAINNYA
+        </div>
+
+        <span id="typing"></span>
+
+        <span class="cursor"></span>
+
+    </div>
+
+
+    <footer>
+        © 2026 • Website Biodata Saya
+    </footer>
+
+</div>
+
+
+<script>
+
+/* =========================
+   ANIMASI BIODATA
+========================= */
+
+function tampilkan(judul, teks) {
+
+    const hasil = document.getElementById("hasil");
+
+    // Kosongkan tulisan sebelumnya
+    hasil.innerHTML = "";
+
+    // Judul
+    const nama = document.createElement("span");
+
+    nama.style.color = "#c4b5fd";
+
+    nama.textContent = judul + " : ";
+
+    // Teks yang akan diketik
+    const tulisan = document.createElement("span");
+
+    hasil.appendChild(nama);
+
+    hasil.appendChild(tulisan);
+
+
+    // Animasi mengetik
+    let i = 0;
+
+    function mengetik() {
+
+        tulisan.textContent = teks.substring(0, i);
+
+        i++;
+
+        if (i <= teks.length) {
+
+            setTimeout(mengetik, 55);
+
+        }
+
+    }
+
+    mengetik();
+}
+
+
+/* =========================
+   ANIMASI COMING SOON
+========================= */
+
+const tulisanComing = [
+
+    "Coming Soon...",
+    "Fitur baru segera hadir...",
+    "Lebih banyak tentang saya ✨"
+
+];
+
+let nomor = 0;
+
+let posisi = 0;
+
+let menghapus = false;
+
+
+function animasiComing() {
+
+    const element = document.getElementById("typing");
+
+    const teks = tulisanComing[nomor];
+
+
+    element.textContent = teks.substring(0, posisi);
+
+
+    // Mengetik
+    if (!menghapus && posisi < teks.length) {
+
+        posisi++;
+
+        setTimeout(animasiComing, 70);
+
+    }
+
+    // Berhenti sebentar
+    else if (!menghapus) {
+
+        menghapus = true;
+
+        setTimeout(animasiComing, 1200);
+
+    }
+
+    // Menghapus
+    else if (posisi > 0) {
+
+        posisi--;
+
+        setTimeout(animasiComing, 35);
+
+    }
+
+    // Ganti tulisan
+    else {
+
+        menghapus = false;
+
+        nomor++;
+
+        if (nomor >= tulisanComing.length) {
+
+            nomor = 0;
+
+        }
+
+        setTimeout(animasiComing, 400);
+
+    }
+
+}
+
+
+animasiComing();
+
+</script>
+
+</body>
+</html>
